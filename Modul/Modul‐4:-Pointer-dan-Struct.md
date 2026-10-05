@@ -173,7 +173,7 @@ int main(void)
 
 Kita sudah mengetahui bahwa array adalah kumpulan data yang disusun secara sekuensial. Karena disusun secara sekuensial, alamat-alamat memori tiap elemen array juga tersusun secara berurutan.
 
-![memory](https://github.com/AlproITS/DasarPemrograman/blob/master/img/memory.PNG)
+![memory](assets/modul-4/memory.PNG)
 
 Bagaimana jika kita ingin mengetahui alamat memori dari array?
 
@@ -332,7 +332,7 @@ Dalam bahasa C, struct adalah salah satu tipe data turunan atau bisa disebut jug
 
 Contoh:
 
-<img src="https://github.com/AlproITS/DasarPemrograman/blob/master/img/struct.PNG" width="200px">
+<img src="assets/modul-4/struct.PNG" width="200px">
 
 Perhatikan gambar di atas. Mahasiswa merupakan suatu entitas yang di dalamnya terdapat atribut-atribut berupa:
    + Nama

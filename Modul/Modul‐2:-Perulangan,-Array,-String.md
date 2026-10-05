@@ -204,7 +204,7 @@ tipe_data identifier_array[size] = {elem1, elem2, elem3, ....}
 ## Mengakses Array
 Seperti yang telah dijelaskan sebelumnya, array disimpan secara sekuensial (pada blok memori secara berurutan). Lalu bagaimana kita mengakses tiap elemennya? Pengaksesan elemen pada array dilakukan dengan menuliskan _identifier_ array-nya lalu digabung dengan menggunakan operator subscript `[]` dengan menyertakan indeks didalamnya.
 
-![akses_array](https://github.com/AlproITS/DP_modul-2/blob/master/img/Array_access.png)
+![akses_array](assets/modul-2/Array_access.png)
 
 Indeks pada array menggunakan _zero-based index_, yang artinya elemen pertama pada array ditunjukkan oleh indeks ke 0 (bukan ke 1) dan elemen terakhir ditunjukkan oleh indeks ke N-1 (misal N adalah panjang array).
 Elemen-elemen pada array dapat diperlakukan sama seperti halnya variabel. Kita dapat melakukan assignment, operasi aritmatika, dan lain-lain.
@@ -271,7 +271,7 @@ int main()
 ```
 Jika diilustrasikan, maka array tersebut akan tampak seperti di bawah.
 
-![array-satu-dimens](https://github.com/AlproITS/DP_modul-2/blob/master/img/1D_Array.png)
+![array-satu-dimens](assets/modul-2/1D_Array.png)
 ### Array Multidimensi
 Sebuah array dikatakan multidimensional apabila tiap elemen array  menampung array lainnya. Apabila array satu dimensi hanya memiliki sebuah index, array multidimensi memiliki dua atau lebih index untuk mengakses elemen dalam array tersebut. 
 Cara deklarasinya pun berbeda dari array satu dimensi. Kita memerlukan N buah kurung siku untuk membuat array dengan N-dimensi.
@@ -286,7 +286,7 @@ int main ()
 }
 ```
 Apabila diilustrasikan, bentuk array dua dimensi layaknya baris dan kolom, seperti gambar di bawah.
-![array-dua-dimensi](https://github.com/AlproITS/DP_modul-2/blob/master/img/2D_Array.png)
+![array-dua-dimensi](assets/modul-2/2D_Array.png)
 
 Selain bentuk dua dimensi, kita dapat membuat array hingga N-dimensi, sesuai kebutuhan.
 # String
